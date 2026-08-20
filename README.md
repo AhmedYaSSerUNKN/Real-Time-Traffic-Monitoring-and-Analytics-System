@@ -711,7 +711,7 @@ If you use this project in your research or work, please cite:
 
 ---
 
-**Last Updated**: December 2024  
+**Last Updated**: June 2026  
 **Version**: 1.0.0  
 **Status**: Active Development
 
